@@ -4,18 +4,8 @@
 
 # Your Wallet the Day After Payday: One Honest Line
 
-> You paid rent, bought one (1) oat latte like a landlord, and now I'm just a leather couch for three expired loyalty cards.
+You paid rent, bought one (1) oat latte like a landlord, and now I'm just a leather couch for three expired loyalty cards.
 
-## Run
+Run: `OUTPUT_DIR=/tmp/out python3 main.py`
 
-```sh
-python3 main.py
-```
-
-This writes the line to `/output/entry.txt`. Set `OUTPUT_DIR` to write it elsewhere, for example:
-
-```sh
-OUTPUT_DIR=/tmp/wallet-payday-out python3 main.py
-```
-
-Verified: 122 characters, one line, sha256 of `entry.txt` is `1a01320a6cd5b60d3b3a41548767e564552a75168e6811c4e023c5e67c973ff4`.
+122 characters · sha256 `1a01320a6cd5b60d3b3a41548767e564552a75168e6811c4e023c5e67c973ff4`
